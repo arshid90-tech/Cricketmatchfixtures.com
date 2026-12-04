@@ -1,8 +1,0 @@
-This is a `package.json` for a small Node.js project called **cricketmatchfixtures-api** (v1.0.0). Here's what's in it:
-
-- **Type:** ES modules (`"type": "module"`), so you use `import` rather than `require`.
-- **Start command:** `npm start` runs `node server.js`.
-- **Dependencies:** `express` ^5.1.0 for the web server and `cors` ^2.8.5 for cross-origin requests.
-- **Private:** it won't be published to npm by accident.
-
-There's no `server.js` in what you uploaded, and the file name has no extension, so it looks like a WhatsApp export of just this one file. What would you like to do with it? I can write the `server.js` for a cricket fixtures API, check the setup, or something else.
