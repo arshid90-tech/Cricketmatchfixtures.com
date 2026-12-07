@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 10000;
 const API_KEY = process.env.CRICKET_API_KEY;
 
 app.use(cors({
-  origin: [
+  origin: [app.use(express.static("public"));
     "https://cricketmatchfixtures.com",
     "https://www.cricketmatchfixtures.com"
   ]
