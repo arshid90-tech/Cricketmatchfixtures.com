@@ -1,1 +1,19 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Cricket match fixtures, live scores and match updates.">
+  <title>Cricket Match Fixtures | Live Scores & Fixtures</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-ball">●</span><span>CRICKET<span class="gold">MATCH</span><br><small>FIXTURES.COM</small></span></a><nav><a href="#home">Home</a><a href="#live">Live Scores</a><a href="#fixtures">Matches</a></nav></header>
+<main id="home">
+  <section class="hero"><div class="eyebrow">YOUR GAME. YOUR FIXTURES.</div><h1>EVERY MATCH.<br><span>ONE DESTINATION.</span></h1><p>Cricket fixtures, live scores and match updates in one place.</p><a class="cta" href="#fixtures">VIEW MATCHES <span>→</span></a><div class="hero-mark">🏏</div></section>
+  <section id="live" class="section"><div class="section-head"><div><div class="eyebrow">FOLLOW THE ACTION</div><h2>LIVE SCORES</h2></div><button class="refresh" data-refresh>↻ Refresh</button></div><div id="live-status" class="notice">Loading live scores…</div><div id="live-list" class="match-grid"></div></section>
+  <section id="fixtures" class="section fixtures"><div class="section-head"><div><div class="eyebrow">DON'T MISS A GAME</div><h2>CURRENT MATCHES</h2></div><button class="refresh" data-refresh>↻ Refresh</button></div><div id="fixture-status" class="notice">Loading matches…</div><div id="fixture-list" class="match-grid"></div></section>
+</main>
+<footer><div class="brand footer-brand">CRICKET<span class="gold">MATCH</span>FIXTURES.COM</div><p>Cricket fixtures and score updates. Match data provided by the configured cricket data service.</p><small>© <span id="year"></span> CricketMatchFixtures.com</small></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
